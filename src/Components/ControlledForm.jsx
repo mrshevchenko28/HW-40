@@ -1,6 +1,6 @@
 import React, { useState } from "react"  
 
-function ControlledComponent(){
+function ControlledForm(){
     const [inputValue, setInputValue] = useState("");
    function handleInputChange(event){
         setInputValue(event.target.value);
@@ -28,4 +28,4 @@ function ControlledComponent(){
     );
 }
 
-export default ControlledComponent
+export default ControlledForm

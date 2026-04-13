@@ -1,6 +1,6 @@
 import React, { useRef } from "react";
 
-function UncontrolledComponent() {
+function UncontrolledForm() {
     const inputRef = useRef(null);
 
     const handleSubmit = (event) => {
@@ -24,4 +24,4 @@ function UncontrolledComponent() {
     );
 };
 
-export default UncontrolledComponent;
+export default UncontrolledForm;
